@@ -1,5 +1,5 @@
 ## 1.1 Perkenalan
-Bahasa pemrograman C dan C++ memiliki sejarah dan penggunaan yang luas dalam dunia komputasi. Meskipun C++ dikembangkan dari C, keduanya memiliki perbedaan mendasar yang membuat C++ lebih cocok untuk pemrograman yang lebih kompleks dan modern.
+Bahasa pemrograman C dan CPP (C++) memiliki sejarah dan penggunaan yang luas dalam dunia komputasi. Meskipun C++ dikembangkan dari C, keduanya memiliki perbedaan mendasar yang membuat C++ lebih cocok untuk pemrograman yang lebih kompleks dan modern.
 
 ### 1.2 Sejarah Singkat
 - **C**: Dikembangkan oleh Dennis Ritchie pada tahun 1972 di Bell Labs untuk sistem operasi Unix.
