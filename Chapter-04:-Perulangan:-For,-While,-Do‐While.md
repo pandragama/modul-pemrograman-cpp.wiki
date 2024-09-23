@@ -1,7 +1,5 @@
 Perulangan adalah salah satu konsep dasar dalam pemrograman yang memungkinkan kita mengeksekusi blok kode berulang kali selama kondisi tertentu terpenuhi. Dalam C++, terdapat tiga jenis perulangan utama yang akan kita bahas: **for**, **while**, dan **do-while**. Ketiganya memiliki fungsi yang mirip tetapi memiliki perbedaan dalam cara penggunaannya.
 
----
-
 ## 4.1. Perulangan `for`
 
 Perulangan `for` digunakan ketika kita sudah mengetahui berapa kali perulangan harus dilakukan. Ini adalah bentuk perulangan yang paling umum digunakan ketika jumlah iterasi diketahui sebelum perulangan dimulai.
@@ -44,8 +42,6 @@ Iterasi ke-4
 Iterasi ke-5
 ```
 
----
-
 ## 4.2. Perulangan `while`
 
 Perulangan `while` digunakan ketika kita tidak mengetahui secara pasti berapa kali perulangan harus dijalankan. Perulangan ini akan terus berjalan selama kondisi tertentu bernilai **true**.
@@ -87,8 +83,6 @@ Angka: 1
 Angka: 2
 ```
 
----
-
 ## 4.3. Perulangan `do-while`
 
 Perulangan `do-while` mirip dengan `while`, tetapi perbedaan utamanya adalah blok kode pada `do-while` **pasti akan dijalankan setidaknya satu kali** meskipun kondisi awal bernilai **false**.
@@ -127,8 +121,6 @@ int main() {
 ```
 Angka: 5
 ```
-
----
 
 ## 4.4. Penggunaan Perintah `break` dan `continue`
 
@@ -174,8 +166,6 @@ Ada dua perintah penting yang sering digunakan dalam perulangan: **break** dan *
    i = 3
    i = 4
    ```
-
----
 
 ## 4.5. Kesimpulan
 
