@@ -80,3 +80,78 @@ Modul ini disusun untuk siapapun yang sudah mempelajari dan mencoba, setidaknya 
 * 7.5. Pointer sebagai Argumen Fungsi
 * 7.6. Kesalahan Umum dengan Pointer
 * 7.7. Kesimpulan
+
+### Chapter 08: Struktur Data ‐ struct dan enum
+* 8.1. struct (Struktur)
+  * 8.1.1. Deklarasi dan Inisialisasi struct
+  * 8.1.2. Inisialisasi dan Penggunaan struct
+  * 8.1.3. Menggunakan struct sebagai Parameter Fungsi
+  * 8.1.4. Struct dalam Array
+* 8.2. enum (Enumerasi)
+  * 8.2.1. Deklarasi enum
+  * 8.2.2. Penggunaan enum
+  * 8.2.3. Mengubah Nilai enum
+* 8.3. Perbandingan struct dan enum
+* 8.4. Contoh Kombinasi struct dan enum
+* 8.5. Kesimpulan
+
+### Chapter 09: File Handling
+* 9.1. Membuka dan Menutup File
+  * 9.1.1. Membuka File untuk Membaca
+  * 9.1.2. Membuka File untuk Menulis
+* 9.2. Mode Akses File
+* 9.3. Membaca dan Menulis File Biner
+  * 9.3.1. Menulis ke File Biner
+  * 9.3.2. Membaca dari File Biner
+* 9.4. Kesalahan yang Mungkin Terjadi dalam File Handling
+* 9.5. Contoh Program File Handling Lengkap
+* 9.6. Kesimpulan
+
+### Chapter 10: Pemrograman Berorientasi Objek (OOP): Kelas dan Objek
+* 10.1. Konsep Dasar OOP
+* 10.2. Kelas dan Objek
+* 10.3. Membuat Kelas dan Objek
+* 10.4. Konstruktor (Constructor)
+* 10.5. Akses Modifier: public, private, dan protected
+* 10.6. Contoh Program Lengkap Kelas dan Objek
+* 10.7. Kesimpulan
+
+### Chapter 11: Pewarisan dan Polimorfisme
+* 11.1. Pewarisan (Inheritance)
+  * 11.1.1. Sintaks Pewarisan
+* 11.2. Tipe Pewarisan
+* 11.3. Pewarisan Berjenjang
+* 11.4. Polimorfisme (Polymorphism)
+* 11.5. Fungsi Virtual dan Polimorfisme Dinamis
+* 11.6. Polimorfisme Statis (Compile-Time)
+* 11.7. Kesimpulan
+
+### Chapter 12: Penanganan Kesalahan (Exception Handling)
+* 12.1. Konsep Dasar Exception Handling
+* 12.2. Sintaks Exception Handling
+* 12.3. Menggunakan Multiple Catch
+* 12.4. Standard Exception Class
+* 12.5. Exception yang Ditentukan Pengguna
+* 12.6. Menangkap Semua Exception
+* 12.7. Kesimpulan
+
+### Chapter 13: Abstract Data Type (ADT)
+* 13.1. Apa yang dimaksud Abstract Data Type?
+* 13.2. Struct Sebagai Implementasi ADT
+  * 13.2.1. Deklarasi Struct Mahasiswa
+  * 13.2.2. Fungsi Operasi untuk ADT Mahasiswa
+  * 13.2.3. Implementasi Lengkap
+* 13.3. Manfaat Penggunaan ADT
+* 13.4. Kesimpulan
+
+### Chapter 14: Header File
+* 14.1. Apa Itu Header File?
+* 14.2. Implementasi Header File
+  * 14.2.1. Membuat Header File mahasiswa.h
+  * 14.2.2. Implementasi Fungsi di File mahasiswa.cpp
+  * 14.2.3. Menggunakan Header File di Program Utama
+  * 14.2.4. Kompilasi dan Eksekusi
+* 14.3. Manfaat Header File
+* 14.4. Praktik Terbaik (Best Practices) dalam Menggunakan Header File
+* 14.5. Header File Standar di C++
+* 14.6. Kesimpulan
