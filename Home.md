@@ -15,3 +15,10 @@ Modul ini disusun untuk siapapun yang sudah mempelajari dan mencoba, setidaknya 
 * 2.3 Operator di C++
 * 2.4 Contoh Program: Operasi Aritmatika dan Logika
 * 2.5 Kesimpulan
+
+### Chapter 03
+* [3.1. Pernyataan If](https://github.com/pandragama/modul-pemrograman-cpp/wiki/Chapter-03:-Kontrol-Aliran-Program:-If,-Else,-Switch#31-pernyataan-if)
+* [3.2. Pernyataan If-Else](https://github.com/pandragama/modul-pemrograman-cpp/wiki/Chapter-03:-Kontrol-Aliran-Program:-If,-Else,-Switch#32-pernyataan-if-else)
+* [3.3. Pernyataan If-Else If-Else](https://github.com/pandragama/modul-pemrograman-cpp/wiki/Chapter-03:-Kontrol-Aliran-Program:-If,-Else,-Switch#33-pernyataan-if-else-if-else)
+* [3.4. Pernyataan Switch](https://github.com/pandragama/modul-pemrograman-cpp/wiki/Chapter-03:-Kontrol-Aliran-Program:-If,-Else,-Switch#34-pernyataan-switch)
+* [3.5. Kesimpulan](https://github.com/pandragama/modul-pemrograman-cpp/wiki/Chapter-03:-Kontrol-Aliran-Program:-If,-Else,-Switch#35-kesimpulan)
