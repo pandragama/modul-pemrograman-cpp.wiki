@@ -255,3 +255,8 @@ Beberapa kesalahan umum yang sering terjadi saat bekerja dengan pointer:
 - Pointer adalah variabel yang menyimpan alamat memori dari variabel lain. Pointer memungkinkan kita mengakses dan memodifikasi nilai variabel lain melalui alamat memori.
 - Pointer dapat digunakan untuk array, pointer ke pointer, dan dalam pengelolaan memori dinamis.
 - Memori dinamis memungkinkan alokasi memori pada saat runtime menggunakan
+
+ `new` dan `delete`.
+- Penggunaan pointer juga dapat meningkatkan fleksibilitas dalam fungsi dan pengelolaan memori, namun kita harus berhati-hati terhadap kesalahan umum seperti null pointer dan memory leak.
+
+Pointer dan memori dinamis adalah konsep lanjutan dalam C++ yang membuka jalan untuk pengelolaan data yang lebih efisien serta struktur data yang lebih kompleks seperti linked list dan tree.
