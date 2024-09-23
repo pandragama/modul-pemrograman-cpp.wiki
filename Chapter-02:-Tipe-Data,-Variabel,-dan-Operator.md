@@ -161,7 +161,7 @@ int main() {
     return 0;
 }
 ```
-### Output
+**Output**
 ```
 Penjumlahan: 15
 Pengurangan: 5
