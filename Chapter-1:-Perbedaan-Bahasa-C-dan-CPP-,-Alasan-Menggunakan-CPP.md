@@ -54,10 +54,10 @@ int main() {
 }
 ```
 
-**Penjelasan Kode:**
-1. **Struct Point:** Membuat tipe data `struct` di C yang merepresentasikan sebuah point dengan koordinat `x` dan `y`.
-2. **Fungsi printPoint:** Fungsi ini menerima sebuah struct `Point` dan mencetak koordinatnya.
-3. **Inisialisasi:** Membuat instance dari struct `Point` dan memanggil fungsi untuk mencetaknya.
+> **Penjelasan Kode:**
+> 1. **Struct Point:** Membuat tipe data `struct` di C yang merepresentasikan sebuah point dengan koordinat `x` dan `y`.
+> 2. **Fungsi printPoint:** Fungsi ini menerima sebuah struct `Point` dan mencetak koordinatnya.
+> 3. **Inisialisasi:** Membuat instance dari struct `Point` dan memanggil fungsi untuk mencetaknya.
 
 ### Contoh dalam Bahasa C++
 
@@ -85,10 +85,10 @@ int main() {
 
 ```
 
-**Penjelasan Kode:**
-1. **Class Point:** Sebuah class yang mendefinisikan `Point` dengan dua atribut `x` dan `y`. Constructor digunakan untuk inisialisasi.
-2. **Method print:** Sebuah method dalam class untuk mencetak nilai `x` dan `y`.
-3. **Inisialisasi:** Membuat objek dari class `Point` dan memanggil method `print` untuk mencetak koordinat.
+> **Penjelasan Kode:**
+> 1. **Class Point:** Sebuah class yang mendefinisikan `Point` dengan dua atribut `x` dan `y`. Constructor digunakan untuk inisialisasi.
+> 2. **Method print:** Sebuah method dalam class untuk mencetak nilai `x` dan `y`.
+> 3. **Inisialisasi:** Membuat objek dari class `Point` dan memanggil method `print` untuk mencetak koordinat.
 
 ### Perbandingan:
 - **C:** Menggunakan struct dan tidak mendukung fungsi anggota (member functions).
