@@ -104,8 +104,6 @@ Hasil kali (5 * 2): 10
 Hasil kali (5 * 3): 15
 ```
 
----
-
 ## 5.5. Fungsi Rekursif
 
 Rekursi adalah teknik di mana sebuah fungsi memanggil dirinya sendiri. Biasanya digunakan untuk menyelesaikan masalah yang dapat dipecah menjadi submasalah yang lebih kecil.
