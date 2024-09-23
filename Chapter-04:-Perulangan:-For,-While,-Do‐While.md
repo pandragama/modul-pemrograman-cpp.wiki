@@ -11,10 +11,10 @@ for (inisialisasi; kondisi; perubahan) {
 }
 ```
 
-**Penjelasan:**
-- **Inisialisasi**: Bagian ini dieksekusi satu kali di awal perulangan. Biasanya digunakan untuk menginisialisasi variabel penghitung.
-- **Kondisi**: Kondisi ini diperiksa setiap kali sebelum blok kode dieksekusi. Jika kondisi bernilai **true**, blok kode di dalam perulangan akan dieksekusi. Jika bernilai **false**, perulangan berhenti.
-- **Perubahan**: Bagian ini dieksekusi di akhir setiap iterasi untuk memperbarui variabel penghitung.
+> **Penjelasan:**
+> - **Inisialisasi**: Bagian ini dieksekusi satu kali di awal perulangan. Biasanya digunakan untuk menginisialisasi variabel penghitung.
+> - **Kondisi**: Kondisi ini diperiksa setiap kali sebelum blok kode dieksekusi. Jika kondisi bernilai **true**, blok kode di dalam perulangan akan dieksekusi. Jika bernilai **false**, perulangan berhenti.
+> - **Perubahan**: Bagian ini dieksekusi di akhir setiap iterasi untuk memperbarui variabel penghitung.
 
 **Contoh:**
 ```cpp
@@ -29,9 +29,9 @@ int main() {
 }
 ```
 
-**Penjelasan:**
-- Perulangan ini akan dijalankan sebanyak 5 kali, dimulai dari nilai `i = 0` hingga `i = 4`.
-- Setiap kali iterasi dilakukan, nilai `i` akan bertambah 1 dan program akan mencetak "Iterasi ke-" beserta nilai `i`.
+> **Penjelasan:**
+> - Perulangan ini akan dijalankan sebanyak 5 kali, dimulai dari nilai `i = 0` hingga `i = 4`.
+> - Setiap kali iterasi dilakukan, nilai `i` akan bertambah 1 dan program akan mencetak "Iterasi ke-" beserta nilai `i`.
 
 **Output:**
 ```
@@ -53,8 +53,8 @@ while (kondisi) {
 }
 ```
 
-**Penjelasan:**
-- Kondisi diperiksa sebelum setiap iterasi. Jika bernilai **true**, blok kode dieksekusi. Jika bernilai **false**, perulangan berhenti.
+> **Penjelasan:**
+> - Kondisi diperiksa sebelum setiap iterasi. Jika bernilai **true**, blok kode dieksekusi. Jika bernilai **false**, perulangan berhenti.
 
 **Contoh:**
 ```cpp
@@ -73,8 +73,8 @@ int main() {
 }
 ```
 
-**Penjelasan:**
-- Pada setiap iterasi, nilai `angka` akan dicek. Jika `angka` kurang dari 3, perulangan akan terus berjalan, dan nilai `angka` akan bertambah setiap kali iterasi.
+> **Penjelasan:**
+> - Pada setiap iterasi, nilai `angka` akan dicek. Jika `angka` kurang dari 3, perulangan akan terus berjalan, dan nilai `angka` akan bertambah setiap kali iterasi.
 
 **Output:**
 ```
@@ -94,8 +94,8 @@ do {
 } while (kondisi);
 ```
 
-**Penjelasan:**
-- Blok kode akan dieksekusi terlebih dahulu sebelum kondisi diperiksa. Setelah itu, selama kondisi bernilai **true**, perulangan akan terus berlanjut.
+> **Penjelasan:**
+> - Blok kode akan dieksekusi terlebih dahulu sebelum kondisi diperiksa. Setelah itu, selama kondisi bernilai **true**, perulangan akan terus berlanjut.
 
 **Contoh:**
 ```cpp
@@ -114,8 +114,8 @@ int main() {
 }
 ```
 
-**Penjelasan:**
-- Meskipun kondisi `angka < 3` sudah bernilai **false** di awal, blok kode tetap dijalankan setidaknya satu kali. Setelah iterasi pertama, perulangan berhenti karena kondisi `angka < 3` bernilai **false**.
+> **Penjelasan:**
+> - Meskipun kondisi `angka < 3` sudah bernilai **false** di awal, blok kode tetap dijalankan setidaknya satu kali. Setelah iterasi pertama, perulangan berhenti karena kondisi `angka < 3` bernilai **false**.
 
 **Output:**
 ```
