@@ -1,6 +1,6 @@
 Kontrol aliran program adalah fitur penting dalam bahasa pemrograman C++ yang memungkinkan kita mengatur jalannya eksekusi berdasarkan kondisi tertentu. Dalam chapter ini, kita akan membahas penggunaan pernyataan **if**, **else**, dan **switch** yang digunakan untuk membuat keputusan di dalam program.
 
-## 3.1. Pernyataan If
+## 3.1 Pernyataan If
 
 Pernyataan `if` digunakan untuk mengeksekusi blok kode hanya jika kondisi tertentu terpenuhi (bernilai **true**).
 
@@ -31,7 +31,7 @@ int main() {
 > - Jika nilai `angka` lebih besar dari 5, pernyataan di dalam blok `if` akan dieksekusi dan mencetak "Angka lebih besar dari 5".
 > - Jika kondisi tidak terpenuhi, kode di dalam blok `if` tidak dijalankan.
 
-## 3.2. Pernyataan If-Else
+## 3.2 Pernyataan If-Else
 
 Pernyataan **if-else** digunakan ketika kita ingin mengeksekusi satu blok kode jika kondisi terpenuhi dan blok kode lain jika kondisi tersebut tidak terpenuhi.
 
@@ -66,7 +66,7 @@ int main() {
 > - Jika nilai `angka` lebih besar dari 5, maka pesan "Angka lebih besar dari 5" akan dicetak.
 > - Jika tidak, maka pesan "Angka kurang dari atau sama dengan 5" yang dicetak.
 
-## 3.3. Pernyataan If-Else If-Else
+## 3.3 Pernyataan If-Else If-Else
 
 Dalam situasi di mana lebih dari dua kemungkinan kondisi, kita dapat menggunakan kombinasi **if-else if-else** untuk mengevaluasi beberapa kondisi secara berurutan.
 
@@ -106,7 +106,7 @@ int main() {
 > - Jika nilai >= 75 tetapi kurang dari 90, "Nilai B" akan dicetak.
 > - Jika tidak ada kondisi yang terpenuhi, "Nilai C" akan dicetak.
 
-## 3.4. Pernyataan Switch
+## 3.4 Pernyataan Switch
 
 Pernyataan **switch** digunakan ketika kita ingin memeriksa nilai sebuah variabel terhadap beberapa kemungkinan nilai tetap. Ini memberikan alternatif yang lebih sederhana daripada menulis banyak pernyataan **if-else if**.
 
@@ -161,7 +161,7 @@ int main() {
 > - Jika `hari` sama dengan 3, maka "Rabu" akan dicetak.
 > - Jika tidak ada nilai yang cocok dengan `case`, maka blok `default` akan dieksekusi.
 
-## 3.5. Kesimpulan
+## 3.5 Kesimpulan
 
 Pernyataan **if**, **else**, dan **switch** adalah alat penting dalam kontrol aliran program. Dengan menggunakan pernyataan ini, kita dapat membuat program yang fleksibel dan dinamis, yang dapat menyesuaikan perilaku berdasarkan berbagai kondisi.
 
