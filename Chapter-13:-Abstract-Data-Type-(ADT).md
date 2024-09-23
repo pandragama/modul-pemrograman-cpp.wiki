@@ -2,9 +2,9 @@
 
 Sebagai contoh, ADT dapat diimplementasikan dalam berbagai bentuk, seperti struktur data (array, linked list, dll.), atau tipe data kompleks seperti struct dalam C++. Pada dasarnya, ADT hanya mendeskripsikan "apa" yang dapat dilakukan, bukan "bagaimana" caranya.
 
-## 13.1. Apa Itu Abstract Data Type?
+## 13.1. Apa yang dimaksud Abstract Data Type?
 
-ADT adalah tipe data di mana hanya operasi yang dapat dilakukan pada data yang ditentukan, bukan cara bagaimana operasi itu diimplementasikan. Dalam hal ini, pengguna ADT hanya peduli tentang bagaimana mereka bisa memanipulasi data melalui fungsi-fungsi yang disediakan, tanpa mengetahui detail bagaimana data tersebut disimpan.
+ADT merupakan penggabungan berbagai object dengan berbagai maca tipe data beserta dengan fungsinya untuk membentuk suatu tipe data baru. ADT dibuat untuk menghindari pemrograman yang kompleks dengan cara menyederhanakan proses pemrograman.
 
 ## 13.2. Struct Sebagai Implementasi ADT
 
