@@ -33,7 +33,7 @@ C++ memiliki kemampuan untuk menghasilkan kode yang sangat efisien secara waktu 
 
 Berikut adalah contoh sederhana perbandingan antara C dan C++ dalam membuat struktur data `Point`:
 
-### Contoh dalam Bahasa C
+**Contoh dalam Bahasa C**
 
 ```c
 #include <stdio.h>
@@ -59,7 +59,7 @@ int main() {
 > 2. **Fungsi printPoint:** Fungsi ini menerima sebuah struct `Point` dan mencetak koordinatnya.
 > 3. **Inisialisasi:** Membuat instance dari struct `Point` dan memanggil fungsi untuk mencetaknya.
 
-### Contoh dalam Bahasa C++
+**Contoh dalam Bahasa C++**
 
 ```cpp
 
@@ -90,7 +90,7 @@ int main() {
 > 2. **Method print:** Sebuah method dalam class untuk mencetak nilai `x` dan `y`.
 > 3. **Inisialisasi:** Membuat objek dari class `Point` dan memanggil method `print` untuk mencetak koordinat.
 
-### Perbandingan:
+**Perbandingan:**
 - **C:** Menggunakan struct dan tidak mendukung fungsi anggota (member functions).
 - **C++:** Memiliki class yang mendukung enkapsulasi dan metode anggota (member functions) untuk lebih baik memodelkan data.
 
