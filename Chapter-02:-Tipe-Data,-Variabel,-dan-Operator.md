@@ -19,6 +19,7 @@ Tipe data adalah jenis nilai yang dapat disimpan dalam sebuah variabel. Dalam C+
 - **String**: Sekumpulan karakter (menggunakan `std::string`).
   - Contoh: `std::string name = "John";`
 - **Struct** dan **Class**: Digunakan untuk mengelompokkan tipe data yang berbeda dalam satu unit.
+> Kunjungi chapter khusus untuk [mengenal `std` dan apa hubungannya dengan `namespace`](https://github.com/pandragama/modul-pemrograman-cpp/wiki/Chapter-02A:-Namespace).
 
 ### 2.1.3 Konstanta
 Selain variabel, kita juga dapat menggunakan **konstanta** yang nilainya tidak dapat diubah setelah didefinisikan, menggunakan kata kunci `const`.
