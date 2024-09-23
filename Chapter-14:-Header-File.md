@@ -10,6 +10,7 @@ Header file biasanya memiliki ekstensi `.h` atau `.hpp`. File ini berisi deklara
 * Konstanta
 * Variabel global (jika diperlukan, meski ini kurang disarankan)
 * Templat
+
 Deklarasi ini kemudian digunakan oleh file implementasi (.cpp) yang akan mendefinisikan logika dari fungsi atau kelas tersebut. File header memungkinkan kita untuk memisahkan definisi dari deklarasi, sehingga pemrograman menjadi lebih modular.
 
 ## 14.2. Implementasi Header File
