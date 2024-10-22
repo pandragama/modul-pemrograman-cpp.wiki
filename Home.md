@@ -1,4 +1,4 @@
-Modul ini disusun untuk siapapun yang sudah mempelajari dan mencoba, setidaknya konsep dasar, bahasa pemrograman **C** dan hendak berkenalan dengan konsep-konsep dasar bahasa pemrograman **C++**.
+Modul ini disusun untuk siapapun yang sudah mempelajari dan mencoba, setidaknya konsep dasar, bahasa pemrograman **C** dan hendak bertransisi atau berkenalan dengan konsep-konsep dasar dalam bahasa pemrograman **C++** yang mungkin sudah dikenali dari bahasa **C**.
 > Terdapat chapter khusus yang tidak dicantumkan dalam daftar isi.
 
 ### Chapter 01: Perbedaan Bahasa C dan C++, Alasan Menggunakan C++
